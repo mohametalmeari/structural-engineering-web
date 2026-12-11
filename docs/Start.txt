@@ -1,0 +1,1 @@
+Read `.github/copilot-instructions.md`, `docs/ARCHITECTURE.md`, `docs/THEME.md`, and `docs/PLAN.md`. Let's begin Phase 1, Step 1.1. Ask me your clarifying questions before creating any files or running commands.
